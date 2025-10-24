@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>MosquitoWatch HR — Data-Driven Equity in Vector Control</title>
+  <meta name="description" content="An interactive dashboard for mosquito risk, weather influence, and equity analysis across Hampton Roads." />
+  <meta name="keywords" content="Hampton Roads, Norfolk, mosquito, equity, public health, Streamlit, GIS" />
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon" />
+  <link href="assets/img/logo.jpg" rel="apple-touch-icon" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700|Raleway:300,400,600,700" rel="stylesheet" />
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet" />
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet" />
+  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet" />
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet" />
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
+
+  <!-- Template Main CSS File -->
+  <link href="assets/css/style.css" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- ======= Header ======= -->
+  <header id="header" class="fixed-top d-flex align-items-center">
+    <div class="container d-flex align-items-center justify-content-between">
+      <div class="logo d-flex align-items-center">
+        <a href="#hero" class="d-flex align-items-center text-decoration-none">
+            <div class="logo d-flex align-items-center">
+                <img src="assets/img/image copy 2.png" alt="NOVAMIND (ODU)" class="me-2" style="height:40px;">
+                <span style="font-weight: 700; color: #E85B29; font-size: 1.2rem;">NOVAMIND (ODU)</span>
+              </div>
+              
+
+         
+        </a>
+      </div>
+
+      <nav id="navbar" class="navbar">
+        <ul>
+          <li><a class="nav-link scrollto active" href="#hero">Home</a></li>
+          <li><a class="nav-link scrollto" href="#about">About</a></li>
+          <li><a class="nav-link scrollto" href="#analysis">Analysis</a></li>
+          <li><a class="nav-link scrollto" href="#visuals">Visuals</a></li>
+          <li><a class="nav-link scrollto" href="#dashboard">Dashboard</a></li>
+        </ul>
+        <i class="bi bi-list mobile-nav-toggle"></i>
+      </nav>
+    </div>
+  </header>
+  <!-- End Header -->
+
+  <!-- ======= Hero Section ======= -->
+  <section id="hero" class="d-flex align-items-center">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-6 order-2 order-lg-1 d-flex flex-column justify-content-center">
+          <h1>MosquitoWatch HR</h1>
+          <h2>Data-Driven Insights for Equitable Control in Hampton Roads</h2>
+          <p class="mt-2" data-aos="fade-up">
+            An interactive dashboard to visualize mosquito risk, weather influence, and equity in vector control across Hampton Roads.
+          </p>
+        </div>
+        <div class="col-lg-6 order-1 order-lg-2 hero-img" data-aos="zoom-in">
+          <img src="assets/img/image.png" class="img-fluid" alt="MosquitoWatch HR" />
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- End Hero -->
+
+  <main id="main">
+    <!-- ======= About Section ======= -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="row justify-content-between">
+          <div class="col-lg-5 d-flex align-items-center justify-content-center about-img" data-aos="zoom-in">
+            <img src="assets/img/image copy.png" class="img-fluid" alt="About MosquitoWatch HR" />
+          </div>
+          <div class="col-lg-6 pt-5 pt-lg-0">
+            <h3 data-aos="fade-up" class="mb-3">ABOUT – MosquitoWatch HR</h3>
+            <div class="row">
+              <div class="col-md-12 text-center" data-aos="fade-up" data-aos-delay="100">
+                <p>
+                  MosquitoWatch HR is a data-driven public health initiative designed to monitor, analyze, and visualize mosquito activity across the Hampton Roads region. By integrating open data from the City of Norfolk—including mosquito-trap counts, disease testing results, citizen service requests, and weather information—the dashboard identifies patterns and disparities in mosquito control efforts.
+                </p>
+                <p>
+                  It uses geospatial mapping, time-series analysis, and equity metrics to highlight communities at greater risk and support fair, evidence-based decision-making. Built entirely in Python and Streamlit, MosquitoWatch HR aims to empower local health departments, researchers, and residents with actionable insights for a healthier and more resilient region.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End About Section -->
+
+    <!-- ======= Analysis Section ======= -->
+    <section id="analysis" class="services section-bg">
+      <div class="container" data-aos="fade-up">
+        <div class="section-title">
+          <p>Analysis</p>
+        </div>
+
+        <div class="row gy-4">
+          <div class="col-md-6 col-lg-4 d-flex" data-aos="zoom-in" data-aos-delay="100">
+            <div class="icon-box">
+              <div class="icon"><i class="bx bx-data"></i></div>
+              <h4>Data Sources</h4>
+              <p>Norfolk trap counts, mosquito-borne disease testing, MyNorfolk service requests, NOAA weather.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 d-flex" data-aos="zoom-in" data-aos-delay="200">
+            <div class="icon-box">
+              <div class="icon"><i class="bx bx-map"></i></div>
+              <h4>Methods</h4>
+              <p>Pandas/GeoPandas cleaning and spatial joins, daily aggregation, correlation analysis, and a Mosquito Risk Index (0–100) blending traps, weather, and complaints.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 d-flex" data-aos="zoom-in" data-aos-delay="300">
+            <div class="icon-box">
+              <div class="icon"><i class="bx bx-trending-up"></i></div>
+              <h4>Key Signals</h4>
+              <p>Risk increases after rainfall and with higher temperatures; equity gaps appear where burden is high but response is low.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End Analysis Section -->
+
+    <!-- ======= Visuals Section ======= -->
+    <section id="visuals" class="portfolio">
+      <div class="container" data-aos="fade-up">
+        <div class="section-title">
+          <p>Data Visualizations</p>
+        </div>
+
+        <p class="mb-4 text-center">
+            Exploratory charts used in the dashboard build.
+          </p>
+          
+          <div class="container">
+            <div class="row gy-4 justify-content-center">
+              <div class="col-md-6 col-sm-12">
+                <a href="assets/img/newplot.png" class="glightbox">
+                  <img src="assets/img/newplot.png" alt="Trap counts trend" class="img-fluid rounded shadow-lg w-100" />
+                </a>
+              </div>
+              <div class="col-md-6 col-sm-12">
+                <a href="assets/img/newplot (1).png" class="glightbox">
+                  <img src="assets/img/newplot (1).png" alt="Rainfall trend" class="img-fluid rounded shadow-lg w-100" />
+                </a>
+              </div>
+            </div>
+          
+            <div class="row gy-4 justify-content-center mt-3">
+              <div class="col-md-6 col-sm-12">
+                <a href="assets/img/newplot (2).png" class="glightbox">
+                  <img src="assets/img/newplot (2).png" alt="Correlation matrix" class="img-fluid rounded shadow-lg w-100" />
+                </a>
+              </div>
+              <div class="col-md-6 col-sm-12">
+                <a href="assets/img/newplot (3).png" class="glightbox">
+                  <img src="assets/img/newplot (3).png" alt="Mosquito trend" class="img-fluid rounded shadow-lg w-100" />
+                </a>
+              </div>
+            </div>
+          
+            <div class="row gy-4 justify-content-center mt-3">
+              <div class="col-md-6 col-sm-12">
+                <a href="assets/img/download.png" class="glightbox">
+                  <img src="assets/img/download.png" alt="Temperature trend" class="img-fluid rounded shadow-lg w-100" />
+                </a>
+              </div>
+              <div class="col-md-6 col-sm-12">
+                <a href="assets/img/download (1).png" class="glightbox">
+                  <img src="assets/img/download (1).png" alt="Humidity correlation" class="img-fluid rounded shadow-lg w-100" />
+                </a>
+              </div>
+            </div>
+          </div>
+          
+          
+      </div>
+    </section>
+    <!-- End Visuals Section -->
+
+    <!-- ======= Dashboard / Maps Section ======= -->
+<section id="cta" class="cta">
+    <div class="container">
+      <div class="section-title" data-aos="zoom-out">
+        <p>Mosquito Hotspots (Norfolk)</p>
+      </div>
+  
+      <!-- Responsive iframe wrapper -->
+      <div class="ratio ratio-16x9 mb-4">
+        <!-- point src to your file path -->
+        <iframe src="Mosquito_Hotspots_Norfolk.html" title="Mosquito Hotspots Norfolk" loading="lazy"></iframe>
+      </div>
+  
+      <div class="section-title" data-aos="zoom-out">
+        <p>Hotspots + MyNorfolk Complaints</p>
+      </div>
+      <div class="ratio ratio-16x9">
+        <iframe src="Mosquito_Hotspots_with_Complaints.html" title="Hotspots with Complaints" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+  <!-- End Dashboard / Maps Section -->
+  
+  </main>
+
+  <!-- ======= Footer ======= -->
+  <footer id="footer">
+    <div class="container text-center">
+      <h3 class="mb-2">MosquitoWatch HR</h3>
+      <p class="mb-3">Open-source analytics for equitable mosquito control in Hampton Roads.</p>
+      
+      <div class="mt-2 small">Team NOVAMIND — Old Dominion University</div>
+      <div class="mt-2 small">Sowmya Sree Bhagyam ● Varsha Natarajan</div>
+    </div>
+  </footer>
+
+  <a href="#" class="back-to-top d-flex align-items-center justify-content-center">
+    <i class="bi bi-arrow-up-short"></i>
+  </a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+
+  <!-- Template Main JS File -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
